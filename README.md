@@ -1,6 +1,6 @@
 # Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 1-12-2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -20,23 +20,23 @@
 ### Step 7.:- Select the Move option for design print position in build tack plate and then after select the Rotate option for rotating the design easily printed and used low print material.
 ### Step 8.:- select the Scale option for design scale according to build tack plate area and then
 ### after click the start option and select printing option standard as shown in below figure.
-### Step 9.:- After completing the all setting then click the Slice option and export the file in gcode Format.
-### Step 10.:- After generate the gcode format then follow the these instruction 
-  ###   ●	Switch on the 3d printer.
-  ###   ●	Place your Pen drive in USB.
-  ###   ●	Clean your surface bed plate.
-  ###   ●	Load your filament into the required extruder as per the requirement.
-  ###   ●	Wait until the nozzle & bed plate comes into the required temperature.
-  ###   ●	Close the doors of the 3d printer.
-  ###   ●	Open the file from the USB storage and select the Print option.
-
-## Input:
+#### Step 9.:- After completing the all setting then click the Slice option and export the file in gcode Format.
+### Step 10.:- After generate the gcode format then follow the these instruction
+### ● Switch on the 3d printer.
+### ● Place your Pen drive in USB.
+### ● Clean your surface bed plate.
+### ● Load your filament into the required extruder as per the requirement.
+### ● Wait until the nozzle & bed plate comes into the required temperature.
+### ● Close the doors of the 3d printer.
+● Open the file from the USB storage and select the Print option.
 
 ### Output:
+<img width="1073" height="753" alt="image" src="https://github.com/user-attachments/assets/e187173c-55cc-490c-9e8a-9e64823299b4" />
 
 
-### Name:
-### Register Number:
+
+### Name:Mithul surya J
+### Register Number: 26011872
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
